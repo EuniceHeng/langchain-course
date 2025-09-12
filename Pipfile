@@ -6,6 +6,8 @@ name = "pypi"
 [packages]
 langchain-community = "*"
 langchain-pinecone = "*"
+langchainhub = "*"
+faiss-cpu = "*"
 
 [dev-packages]
 
